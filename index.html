@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Moto Escuela del Oeste | Aprendé a conducir con seguridad</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;800&amp;family=Inter:wght@400;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;family=Montserrat:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 48;
+        }
+        .hard-shadow {
+            box-shadow: 4px 4px 0px 0px #1c1b1b;
+        }
+        .hard-shadow-hover:hover {
+            box-shadow: 6px 6px 0px 0px #1c1b1b;
+            transform: translate(-2px, -2px);
+        }
+        .orange-gradient-overlay {
+            background: linear-gradient(to right, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.4) 50%, rgba(0,0,0,0) 100%);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "inverse-surface": "#313030",
+                      "primary": "#904d00",
+                      "on-background": "#1c1b1b",
+                      "surface-bright": "#fcf9f8",
+                      "on-primary-fixed-variant": "#6e3900",
+                      "on-tertiary-fixed": "#001e2e",
+                      "on-tertiary-fixed-variant": "#004c6c",
+                      "on-secondary": "#ffffff",
+                      "primary-fixed": "#ffdcc3",
+                      "secondary-fixed-dim": "#3de273",
+                      "error": "#ba1a1a",
+                      "primary-fixed-dim": "#ffb77d",
+                      "on-secondary-fixed-variant": "#005322",
+                      "error-container": "#ffdad6",
+                      "on-secondary-fixed": "#002109",
+                      "inverse-primary": "#ffb77d",
+                      "surface-container": "#f0eded",
+                      "on-primary-container": "#623200",
+                      "on-surface": "#1c1b1b",
+                      "surface-container-highest": "#e5e2e1",
+                      "outline": "#897362",
+                      "surface-container-high": "#eae7e7",
+                      "tertiary-fixed": "#c7e7ff",
+                      "on-tertiary": "#ffffff",
+                      "surface-variant": "#e5e2e1",
+                      "on-error-container": "#93000a",
+                      "tertiary-fixed-dim": "#85cfff",
+                      "on-secondary-container": "#007232",
+                      "on-primary": "#ffffff",
+                      "tertiary": "#00658f",
+                      "on-error": "#ffffff",
+                      "surface-container-low": "#f6f3f2",
+                      "secondary": "#006d2f",
+                      "on-tertiary-container": "#004360",
+                      "on-primary-fixed": "#2f1500",
+                      "primary-container": "#ff8c00",
+                      "outline-variant": "#ddc1ae",
+                      "surface": "#fcf9f8",
+                      "inverse-on-surface": "#f3f0ef",
+                      "background": "#fcf9f8",
+                      "on-surface-variant": "#564334",
+                      "surface-dim": "#dcd9d9",
+                      "secondary-fixed": "#66ff8e",
+                      "secondary-container": "#5dfd8a",
+                      "surface-tint": "#904d00",
+                      "tertiary-container": "#00b5fc",
+                      "surface-container-lowest": "#ffffff"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "margin-desktop": "64px",
+                      "margin-mobile": "20px",
+                      "section-gap-mobile": "48px",
+                      "base": "8px",
+                      "gutter": "24px",
+                      "section-gap-desktop": "80px"
+              },
+              "fontFamily": {
+                      "headline-md": ["Montserrat"],
+                      "body-lg": ["Inter"],
+                      "display-lg-mobile": ["Montserrat"],
+                      "body-md": ["Inter"],
+                      "button-text": ["Montserrat"],
+                      "headline-sm": ["Montserrat"],
+                      "label-bold": ["Inter"],
+                      "display-lg": ["Montserrat"]
+              },
+              "fontSize": {
+                      "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "700"}],
+                      "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "display-lg-mobile": ["36px", {"lineHeight": "1.2", "fontWeight": "800"}],
+                      "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                      "button-text": ["16px", {"lineHeight": "1", "fontWeight": "700"}],
+                      "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "700"}],
+                      "label-bold": ["14px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                      "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}]
+              }
+            }
+          }
+        }
+    </script>
+</head>
+<body class="bg-background text-on-surface font-body-md overflow-x-hidden">
+<!-- Header / TopAppBar -->
+<header class="bg-surface/90 dark:bg-inverse-surface/90 backdrop-blur-md border-b-2 border-outline/10 docked full-width top-0 sticky z-40 transition-all duration-300">
+<nav class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-4 w-full max-w-7xl mx-auto">
+<div class="text-headline-sm font-headline-sm text-primary dark:text-primary-fixed uppercase tracking-tighter">
+                Moto Escuela del Oeste
+            </div>
+<!-- Mobile Menu Toggle -->
+<button class="md:hidden text-primary" id="menuToggle">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<!-- Desktop Links -->
+<div class="hidden md:flex items-center gap-8">
+<a class="text-primary dark:text-primary-fixed font-bold border-b-2 border-primary font-button-text text-button-text" href="#inicio">Inicio</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors duration-200 font-button-text text-button-text" href="#nosotros">Nosotros</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors duration-200 font-button-text text-button-text" href="#servicios">Servicios</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors duration-200 font-button-text text-button-text" href="#testimonios">Testimonios</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors duration-200 font-button-text text-button-text" href="#contacto">Contacto</a>
+</div>
+</nav>
+<!-- Mobile Dropdown -->
+<div class="hidden md:hidden bg-surface-container-highest px-margin-mobile py-4 flex flex-col gap-4 border-t border-outline/10" id="mobileMenu">
+<a class="text-primary font-bold" href="#inicio">Inicio</a>
+<a href="#nosotros">Nosotros</a>
+<a href="#servicios">Servicios</a>
+<a href="#testimonios">Testimonios</a>
+<a href="#contacto">Contacto</a>
+</div>
+</header>
+<!-- Hero Section -->
+<section class="relative min-h-[870px] flex items-center overflow-hidden" id="inicio">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover" data-alt="A powerful modern black motorcycle parked on a clean urban asphalt road during the golden hour. The sunlight reflects off the chrome engine parts, creating a high-contrast and dynamic scene with warm orange tones and deep shadows. The atmosphere is professional, sleek, and adventurous, highlighting the freedom of the open road." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQOSq-he4HE-W0SBg1Q5K3xvXe9_jERJLfMSfmLEb0XhMIbVk89OPl8rNIWJYZmdihNAM7EBK-31CKE-IKnbEQ67O4IFoa9TBad5kCT83_MWEvRBtWJ9SN9sqIzpphIeJXM9kXMJy5LzA-0SIQsDVKv3psl9CZu9JJjeaUMo_G7Uyfk0kJchcqCd7LgewVBGv-TiDUI_6tL0P-cRwpyycQGAc9SlqmXLqGHDDKhMzynv4FIWMgZiiPPyqn-FA1PlqwVEwNQG0rnA"/>
+<div class="absolute inset-0 orange-gradient-overlay"></div>
+</div>
+<div class="relative z-10 px-margin-mobile md:px-margin-desktop w-full max-w-7xl mx-auto py-section-gap-mobile md:py-section-gap-desktop">
+<div class="max-w-2xl text-white space-y-6">
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg leading-tight">
+                    Aprendé a manejar tu moto con <span class="text-primary-container">confianza</span>
+</h1>
+<p class="font-body-lg text-body-lg opacity-90 max-w-lg">
+                    Clases personalizadas, alquiler de motos para examen y formación en todas las categorías. Cobertura en Zona Oeste y CABA.
+                </p>
+<div class="pt-4">
+<a class="inline-flex items-center gap-3 bg-secondary text-on-secondary px-8 py-5 rounded-full font-button-text text-button-text hard-shadow transition-all hover:scale-105" href="https://wa.me/541169787898" style="background-color: #25D366;">
+<span class="material-symbols-outlined" data-icon="chat">chat</span>
+                        Reservá tu clase por WhatsApp
+                    </a>
+</div>
+</div>
+</div>
+</section>
+<!-- Social Proof -->
+<div class="bg-inverse-surface py-6">
+<div class="px-margin-mobile md:px-margin-desktop max-w-7xl mx-auto flex flex-wrap justify-center md:justify-start items-center gap-6 md:gap-12 text-surface-container-lowest">
+<div class="flex items-center gap-2">
+<span class="text-primary-container font-headline-sm">4.7 / 5</span>
+<div class="flex text-primary-container">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">star_half</span>
+</div>
+<span class="font-label-bold text-label-bold opacity-70">en Google Maps</span>
+</div>
+<div class="h-8 w-px bg-outline/30 hidden md:block"></div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-container">verified_user</span>
+<span class="font-label-bold text-label-bold">+100 alumnos satisfechos</span>
+</div>
+<div class="h-8 w-px bg-outline/30 hidden md:block"></div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-container">location_on</span>
+<span class="font-label-bold text-label-bold">Zona Oeste &amp; CABA</span>
+</div>
+</div>
+</div>
+<!-- Services Section -->
+<section class="py-section-gap-mobile md:py-section-gap-desktop px-margin-mobile md:px-margin-desktop max-w-7xl mx-auto" id="servicios">
+<div class="text-center mb-16 space-y-2">
+<span class="text-primary font-label-bold uppercase tracking-widest">Nuestra Oferta</span>
+<h2 class="font-headline-md text-headline-md">Servicios Especializados</h2>
+<div class="w-24 h-1 bg-primary mx-auto mt-4"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap- gutter">
+<!-- Service 1 -->
+<div class="bg-surface border-2 border-on-background/10 hard-shadow p-8 flex flex-col gap-4 group hover:border-primary transition-colors">
+<div class="w-12 h-12 bg-primary-fixed flex items-center justify-center text-primary mb-2">
+<span class="material-symbols-outlined text-3xl">sports_score</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm">Clases Personalizadas</h3>
+<p class="font-body-md text-body-md text-on-surface-variant flex-grow">Adaptadas a tu nivel, desde cero o para perfeccionar. Aprendé a tu ritmo con instructores expertos.</p>
+<span class="font-label-bold text-label-bold text-primary group-hover:translate-x-2 transition-transform inline-flex items-center gap-2">Saber más <span class="material-symbols-outlined">arrow_forward</span></span>
+</div>
+<!-- Service 2 -->
+<div class="bg-surface border-2 border-on-background/10 hard-shadow p-8 flex flex-col gap-4 group hover:border-primary transition-colors">
+<div class="w-12 h-12 bg-primary-fixed flex items-center justify-center text-primary mb-2">
+<span class="material-symbols-outlined text-3xl">two_wheeler</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm">Alquiler para Examen</h3>
+<p class="font-body-md text-body-md text-on-surface-variant flex-grow">Unidades de 110cc, 125cc, 150cc y 250cc listas para rendir. No te preocupes por la moto, nosotros te la llevamos.</p>
+<span class="font-label-bold text-label-bold text-primary group-hover:translate-x-2 transition-transform inline-flex items-center gap-2">Saber más <span class="material-symbols-outlined">arrow_forward</span></span>
+</div>
+<!-- Service 3 -->
+<div class="bg-surface border-2 border-on-background/10 hard-shadow p-8 flex flex-col gap-4 group hover:border-primary transition-colors">
+<div class="w-12 h-12 bg-primary-fixed flex items-center justify-center text-primary mb-2">
+<span class="material-symbols-outlined text-3xl">assignment_turned_in</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm">Preparación Examen</h3>
+<p class="font-body-md text-body-md text-on-surface-variant flex-grow">Acompañamiento y práctica de maniobras específicas. Te enseñamos los trucos para aprobar sin nervios.</p>
+<span class="font-label-bold text-label-bold text-primary group-hover:translate-x-2 transition-transform inline-flex items-center gap-2">Saber más <span class="material-symbols-outlined">arrow_forward</span></span>
+</div>
+<!-- Service 4 -->
+<div class="bg-surface border-2 border-on-background/10 hard-shadow p-8 flex flex-col gap-4 group hover:border-primary transition-colors">
+<div class="w-12 h-12 bg-primary-fixed flex items-center justify-center text-primary mb-2">
+<span class="material-symbols-outlined text-3xl">category</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm">Todas las Categorías</h3>
+<p class="font-body-md text-body-md text-on-surface-variant flex-grow">Formación integral para cualquier tipo de licencia de moto. Desde ciclomotores hasta alta cilindrada.</p>
+<span class="font-label-bold text-label-bold text-primary group-hover:translate-x-2 transition-transform inline-flex items-center gap-2">Saber más <span class="material-symbols-outlined">arrow_forward</span></span>
+</div>
+</div>
+</section>
+<!-- About Us Section -->
+<section class="bg-surface-container-high py-section-gap-mobile md:py-section-gap-desktop overflow-hidden" id="nosotros">
+<div class="px-margin-mobile md:px-margin-desktop max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div class="relative">
+<div class="absolute -top-4 -left-4 w-24 h-24 bg-primary-container z-0"></div>
+<img class="relative z-10 w-full aspect-video lg:aspect-square object-cover border-4 border-on-background hard-shadow" data-alt="A focused motorcycle instructor in professional safety gear showing a student how to handle the handlebars of a parked motorcycle in a dedicated practice lot. The lighting is bright and clear, emphasizing the educational environment. The style is urban and authoritative, with a clean and safe aesthetic that inspires confidence in the learning process." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBa4dhUNTazGygO4Fbw2qpmQuVMFKW39QvddQqpcqvmLPYPeT20Ap78FMu_I6DRlsXeo3l6zbWyWRr-4mDA6eUL3Bu-PIuD2568Nlv5i_E6Fa9VJBnzUiTR36Vi8Nmla1n-ID-vDM8UP_XLe-wwwGX9OCjeuNj4-X6UcFUnqbXArpUubnYy1y9YCFPMim7cx4KvZvI-vo141X7Pl-vNUQgEut86OFa5RqzdPNcwOGM5yJppQ6vC-jbziYr_MTH7CiNU5VT_Rq1i6A"/>
+</div>
+<div class="space-y-6">
+<span class="text-primary font-label-bold uppercase tracking-widest">Nuestra Historia</span>
+<h2 class="font-headline-md text-headline-md">Más que una escuela, tu camino al éxito</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+                    En <span class="font-bold text-on-surface">Moto Escuela del Oeste</span>, creemos que manejar una moto es una gran decisión, pero debe hacerse con responsabilidad. Operamos en toda la Zona Oeste del GBA y CABA, brindando una formación técnica superior.
+                </p>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                    Nuestra reputación se basa en la paciencia, el profesionalismo y el éxito de nuestros alumnos. No solo te enseñamos a pasar un examen, te enseñamos a convivir con el tránsito urbano de forma segura.
+                </p>
+<ul class="space-y-3 pt-4">
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-label-bold">Instructores certificados y con años de experiencia.</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-label-bold">Flexibilidad horaria total para tus clases.</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-label-bold">Seguridad garantizada en cada práctica.</span>
+</li>
+</ul>
+</div>
+</div>
+</section>
+<!-- Testimonials Section -->
+<section class="py-section-gap-mobile md:py-section-gap-desktop px-margin-mobile md:px-margin-desktop max-w-7xl mx-auto" id="testimonios">
+<div class="text-center mb-16 space-y-2">
+<span class="text-primary font-label-bold uppercase tracking-widest">Opiniones</span>
+<h2 class="font-headline-md text-headline-md">Lo que dicen nuestros alumnos</h2>
+<div class="w-24 h-1 bg-primary mx-auto mt-4"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Testimonial 1 -->
+<div class="bg-surface-container-low p-8 border-l-4 border-primary italic relative">
+<span class="material-symbols-outlined text-primary/20 text-6xl absolute top-4 right-4">format_quote</span>
+<p class="font-body-md text-body-md mb-6 relative z-10">"Excelente predisposición del instructor, me sentí muy seguro desde el primer momento. Las explicaciones son clarísimas."</p>
+<div class="font-button-text text-button-text font-bold">Juan P.</div>
+<div class="text-primary-container text-sm">Alumno Nivel Inicial</div>
+</div>
+<!-- Testimonial 2 -->
+<div class="bg-surface-container-low p-8 border-l-4 border-primary italic relative">
+<span class="material-symbols-outlined text-primary/20 text-6xl absolute top-4 right-4">format_quote</span>
+<p class="font-body-md text-body-md mb-6 relative z-10">"No tenía moto propia y el servicio de alquiler para el examen me salvó. ¡Aprobé a la primera sin problemas!"</p>
+<div class="font-button-text text-button-text font-bold">María L.</div>
+<div class="text-primary-container text-sm">Alquiler de Moto</div>
+</div>
+<!-- Testimonial 3 -->
+<div class="bg-surface-container-low p-8 border-l-4 border-primary italic relative">
+<span class="material-symbols-outlined text-primary/20 text-6xl absolute top-4 right-4">format_quote</span>
+<p class="font-body-md text-body-md mb-6 relative z-10">"Clases 100% personalizadas. Se adaptaron a mis horarios y ritmo perfectamente. Muy recomendables."</p>
+<div class="font-button-text text-button-text font-bold">Carlos R.</div>
+<div class="text-primary-container text-sm">Perfeccionamiento Urbano</div>
+</div>
+</div>
+</section>
+<!-- Location & Contact -->
+<section class="bg-on-background text-surface py-section-gap-mobile md:py-section-gap-desktop" id="contacto">
+<div class="px-margin-mobile md:px-margin-desktop max-w-7xl mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+<div class="space-y-8">
+<h2 class="font-headline-md text-headline-md text-primary-container">¿Listo para empezar?</h2>
+<p class="font-body-lg text-body-lg opacity-80">Estamos presentes en los puntos estratégicos para tu comodidad.</p>
+<div class="space-y-6">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary-container p-2 bg-white/10 rounded">location_on</span>
+<div>
+<h4 class="font-button-text text-button-text mb-1">Cobertura</h4>
+<p class="opacity-70">Zona Oeste GBA (Ramos Mejía, etc.) y CABA.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary-container p-2 bg-white/10 rounded">schedule</span>
+<div>
+<h4 class="font-button-text text-button-text mb-1">Horarios de Atención</h4>
+<p class="opacity-70">Lunes a viernes 9 a 18 hs.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary-container p-2 bg-white/10 rounded">call</span>
+<div>
+<h4 class="font-button-text text-button-text mb-1">WhatsApp / Celular</h4>
+<p class="text-headline-sm font-headline-sm">011 6978-7898</p>
+</div>
+</div>
+</div>
+<a class="inline-flex items-center gap-3 bg-secondary text-on-secondary px-8 py-5 rounded-full font-button-text text-button-text hover:brightness-110 transition-all w-full md:w-auto justify-center" href="https://wa.me/541169787898" style="background-color: #25D366;">
+<span class="material-symbols-outlined" data-icon="chat">chat</span>
+                        Contactar por WhatsApp Ahora
+                    </a>
+</div>
+<div class="h-[400px] w-full border-4 border-white/10 hard-shadow overflow-hidden relative grayscale hover:grayscale-0 transition-all duration-500">
+<img class="w-full h-full object-cover" data-alt="A stylized overhead map view of an urban landscape with orange highlight markers indicating various service points throughout a city. The aesthetic is clean and high-contrast, following the brand colors of orange and black. It represents a professional coverage area map for a business operating in diverse metropolitan neighborhoods." data-location="Buenos Aires" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB4MmXG5SZeU7BWa7ZgFZYpWG_SjIXC7IDoacp1TUYdKRnci7INRhbSCJZwP_SBkZlNHXR184t7KwKPTG6jDgkmrIH3B4GgpLpR2SF5SzZ6IOAWrmSXyKbEDcNQjdtINuDxgZtBW51deTH-t4mVKzbKzFCvY_sxD_sUNBb7aSrvvnCEK1ZJUjwiHYv7nSDJNif1s4iykxvCEAjszCoxqjiT14xPTlCEzpK7tsj1qMjY3l13R4eHqwyHyUP2iV_1prQtFjpv8dE-4w"/>
+<div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+<div class="bg-primary text-on-primary px-4 py-2 font-label-bold flex items-center gap-2">
+<span class="material-symbols-outlined">explore</span>
+                            ZONA DE COBERTURA
+                        </div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-inverse-surface dark:bg-surface-container-lowest border-t-2 border-primary">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter px-margin-mobile md:px-margin-desktop py-section-gap-desktop w-full max-w-7xl mx-auto items-center">
+<div class="font-headline-sm text-headline-sm text-surface-container-lowest">
+                Moto Escuela del Oeste
+            </div>
+<div class="flex flex-col gap-2 font-body-md text-body-md text-surface-variant/80">
+<span class="hover:translate-x-1 transition-transform duration-200">WhatsApp: 011 6978-7898</span>
+<span class="hover:translate-x-1 transition-transform duration-200">Lun-Vie 9-18hs</span>
+<span class="hover:translate-x-1 transition-transform duration-200">Zona Oeste &amp; CABA</span>
+</div>
+<div class="text-surface-variant/80 font-body-md text-body-md md:text-right">
+                Moto Escuela del Oeste. Todos los derechos reservados.
+            </div>
+</div>
+</footer>
+<!-- Floating WhatsApp Button -->
+<div class="fixed bottom-0 right-0 z-50 p-6">
+<a class="flex items-center gap-2 bg-secondary text-on-secondary p-4 rounded-full shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] hover:brightness-110 transition-all active:translate-y-1 active:translate-x-1 active:shadow-none" href="https://wa.me/541169787898" style="background-color: #25D366;">
+<span class="material-symbols-outlined" data-icon="chat">chat</span>
+<span class="font-label-bold text-label-bold">Consultá por WhatsApp</span>
+</a>
+</div>
+<script>
+        const menuToggle = document.getElementById('menuToggle');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        menuToggle.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close menu on link click
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Scroll animation for header
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('py-2');
+                header.classList.remove('py-4');
+            } else {
+                header.classList.add('py-4');
+                header.classList.remove('py-2');
+            }
+        });
+    </script>
+</body></html>
